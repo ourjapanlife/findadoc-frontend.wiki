@@ -12,7 +12,7 @@
 
 Format: **As a [specific type of user], I want to [do an action] so that I can [achieve a goal].**
 
-Try to not get "code-brain" 😉 and think too much from the developer implementation side:
+Try to think from the user perspective and not be too influenced by developer implementation:
 
 🥴 As a user, I want to press a button so that I can submit a POST request to a backend server.
 
