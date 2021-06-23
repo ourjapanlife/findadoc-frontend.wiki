@@ -20,6 +20,9 @@ _Do people come to websites just to push buttons? Probably not. Let's try again_
 
 🙂 As a user, I want to submit a new clinic so that I can help my community get vaccinated.
 
-_Better, but let's be more specific about the user type_
+_Better, but let's be more specific about the user type, since there are different categories of people using our site_
 
 😄  As a member of the community, I want to submit a new clinic so that I can help my neighbors get vaccinated.
+
+
+Read more here: https://www.mountaingoatsoftware.com/agile/user-stories
