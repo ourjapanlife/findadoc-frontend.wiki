@@ -1,4 +1,4 @@
-# 
+# Findadoc User goals
 
 1. As a **resident of Japan**, I want to **find a nearby clinic** so that I can **get vaccinated**
 
