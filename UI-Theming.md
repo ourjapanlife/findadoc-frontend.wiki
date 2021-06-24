@@ -34,8 +34,11 @@ Avoid adding other icon libraries like font-awesome, etc., for consistency and t
 
 ### Colors:
 
-Project Color Palette: TBD by @LaShawn
+Project Color Palette: TBD by @LaShawn, for now, reference the colors she's set in the nuxt config
 
 Please choose colors from the Material Palette: https://v15.vuetifyjs.com/en/framework/colors#material-colors
 
+## Accessibility Checking Tools
 
+- [Chrome Devtools Accessibility](https://developer.chrome.com/docs/devtools/accessibility/reference/)
+- [WAVE](https://wave.webaim.org/)
