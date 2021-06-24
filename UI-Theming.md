@@ -13,11 +13,11 @@ We welcome suggestions, especially from UI/UX designers
 
 ## Material Design
 
-In general we use [Material Design](https://material.io/design) via the Vuetify Framework version 1.5:
+In general we use [Material Design](https://material.io/design) via the Vuetify Framework:
 
-- [Vuetify API Components](https://v15.vuetifyjs.com/en/components/api-explorer)
-- [Breakpoints for responsive design](https://v15.vuetifyjs.com/en/framework/breakpoints)
-- [Grid System](https://v15.vuetifyjs.com/en/framework/grid)
+- [Vuetify Website](https://vuetifyjs.com/en/introduction/why-vuetify/)
+- [Breakpoints for responsive design](https://vuetifyjs.com/en/features/breakpoints/)
+- [Grid System](https://vuetifyjs.com/en/components/grids/)
 
 ### Text
 
@@ -34,9 +34,9 @@ Avoid adding other icon libraries like font-awesome, etc., for consistency and t
 
 ### Colors:
 
-Project Color Palette: TBD by @LaShawn, for now, reference the colors she's set in the nuxt config
+Project Color Palette: TBD by @LaShawn, for now, reference the colors she's set in the Nuxt config
 
-Please choose colors from the Material Palette: https://v15.vuetifyjs.com/en/framework/colors#material-colors
+Please choose colors from the Material Palette: https://vuetifyjs.com/en/styles/colors/#material-colors
 
 ## Accessibility Checking Tools
 
