@@ -1,5 +1,3 @@
-# Troubleshooting :sob: :sob: :sob: => 😊 :blush: 😊
-
 ## Submodule Troubleshooting
 
 In general we do not update the submodule outside of the workflow described on the README page.
